@@ -1,6 +1,6 @@
-# 🔍 Filtrando Campos Específicos em JSON no Postman
+# 📑 Filtrando Campos Específicos em JSON no Postman
 
-🔍 Você já perdeu tempo procurando campos específicos em uma resposta JSON enorme no Postman?
+Você já perdeu tempo procurando campos específicos em uma resposta JSON enorme no Postman?
 
 Isso estava me atrapalhando nos testes: a resposta JSON tinha dezenas de campos, mas eu só precisava validar alguns deles.  
 Ficar usando a lupa ou rolando o corpo da resposta estava me fazendo perder tempo e foco.
