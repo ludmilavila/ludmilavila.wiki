@@ -1,4 +1,4 @@
-# 📚 Meus Artigos
+# ✍️ Meus Artigos
 
 Bem-vindo(a) à minha Wiki!  
 Aqui compartilho aprendizados e reflexões sobre **Qualidade de Software**, com foco em testes, automação e boas práticas.
