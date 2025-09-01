@@ -24,6 +24,6 @@ A ideia é:
 
 ---
 
-## 📫 Vamos conectar?
+## 📫 Vamos nos conectar?
 
 🔗 [LinkedIn](https://www.linkedin.com/in/ludmilaavilamendes)  
