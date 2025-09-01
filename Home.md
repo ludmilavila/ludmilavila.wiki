@@ -8,6 +8,7 @@ Aqui compartilho aprendizados e reflexões sobre **Qualidade de Software**, com 
 ## 🔍 Índice de Artigos
 
 - [Heurística VADER para Testes de API](./Heuristica-VADER-para-Testes-de-API)  
+- [Heurísticas de Teste](./Heuristicas-de-Teste)
 <!-- Adicione novos artigos aqui -->
 
 ---
