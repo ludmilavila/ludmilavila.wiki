@@ -13,5 +13,6 @@ Ao executar a requisição, o console do Postman me mostra apenas os dados que r
 
 📌 Isso agiliza meus testes, reduz erros e facilita muito quando preciso validar várias combinações rapidamente.
 
-Veja no print abaixo um exemplo fictício com dados comuns de cadastro de cliente que preparei para ilustrar o script.
+Veja no print abaixo um exemplo fictício com dados comuns de cadastro de cliente que preparei para ilustrar o script:
+
 ![Exemplo de Script Postman](https://github.com/user-attachments/assets/24bc8849-1d31-42ab-bac4-b40d273b1afb)
