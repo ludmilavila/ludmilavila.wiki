@@ -52,4 +52,4 @@ Avalie se o **tempo de resposta** está aceitável e como a API se comporta sob 
 🧠 Para compartilhar esse conteúdo de forma mais **visual e didática**, criei um **mind map** representando a heurística VADER.  
 A imagem está abaixo:  
 
-![Mind Map VADER](./https://github.com/user-attachments/assets/3ab84d43-d501-4076-9565-d7816d59e52c)
+![Mind Map VADER](https://github.com/user-attachments/assets/3ab84d43-d501-4076-9565-d7816d59e52c)
